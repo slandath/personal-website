@@ -5,11 +5,12 @@
     <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
   </header>
   <div class="post-content md-content">
-    <ul class="cert-list">
-      {{ range hugo.Data.certifications }}
-      <li><a href="{{ .url }}">{{ .name }}</a> — {{ .description | markdownify }}</li>
-      {{ end }}
-    </ul>
+    {{ range hugo.Data.certifications }}
+    <section class="cert-entry">
+      <h2><a href="{{ .url }}">{{ .name }}</a></h2>
+      <p>{{ .description | markdownify }}</p>
+    </section>
+    {{ end }}
   </div>
   <footer class="post-footer">
     {{ partial "post_nav_links.html" . }}

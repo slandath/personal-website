@@ -323,32 +323,33 @@ button:focus-visible {
     color: var(--theme);
 }
 
-/* Certifications cards */
-.post-content .cert-list {
-    list-style: none;
-    display: grid;
-    gap: 0.9rem;
-    padding: 0;
-    margin: 1.2rem 0;
-}
-
-.cert-list li {
+/* Certifications entries: heading + description text */
+.cert-entry {
     background: var(--entry);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
     border-radius: var(--radius);
-    padding: 1rem 1.25rem;
+    padding: 1.15rem 1.4rem;
+    margin: 1.1rem 0;
     box-shadow: 0 4px 14px rgb(20 23 29 / 0.05);
     transition: transform 0.18s ease;
 }
 
-.cert-list li:hover {
+.cert-entry:hover {
     transform: translateX(3px);
 }
 
-.cert-list a {
-    font-weight: 700;
+.cert-entry h2 {
+    margin: 0 0 0.3rem;
+    font-size: 1.25rem;
+}
+
+.cert-entry h2 a {
     text-decoration: none;
+}
+
+.cert-entry p {
+    margin: 0.2rem 0 0.3rem;
 }
 
 /* Prev/next section navigation */
@@ -386,7 +387,7 @@ button:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
     .section-cards li,
-    .cert-list li,
+    .cert-entry li,
     .profile .button,
     .job-nav a,
     .social-icons a {
@@ -394,7 +395,7 @@ button:focus-visible {
     }
 
     .section-cards li:hover,
-    .cert-list li:hover,
+    .cert-entry li:hover,
     .profile .button:hover,
     .job-nav a:hover,
     .social-icons a:hover {
@@ -419,7 +420,7 @@ button:focus-visible {
     }
 
     .job-card,
-    .cert-list li {
+    .cert-entry li {
         box-shadow: none;
         break-inside: avoid;
     }
