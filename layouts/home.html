@@ -1,15 +1,5 @@
 {{ define "main" }}
-<article class="post-single">
-  <header class="post-header">
-    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
-    {{- with .Description }}
-    <div class="post-description">{{ . | markdownify }}</div>
-    {{- end }}
-  </header>
-
-  <div class="post-content">
-    <p><img src="{{ "/images/headshot.jpeg" | relURL }}" alt="Tom Slanda" width="160"></p>
-
+<main>
     <p><a href="{{ "/Resume.pdf" | relURL }}">Download PDF</a></p>
 
     <h2 id="certifications">Certifications</h2>
@@ -55,6 +45,5 @@
     {{ end }}
 
     {{ .Content }}
-  </div>
-</article>
+</main>
 {{ end }}

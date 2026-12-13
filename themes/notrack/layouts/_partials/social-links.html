@@ -1,0 +1,35 @@
+{{- /* Renders an <li> with a link and an icon for each site in
+       site.Params.social, ordered by the weights in
+       data/notrack/social.yaml. Sites that aren't in that file are left
+       out with a warning. */ -}}
+{{- $socialMap := hugo.Data.notrack.social -}}
+{{- $socialArray := slice -}}
+{{- range $website, $user := site.Params.social -}}
+    {{- with $website | lower | index $socialMap -}}
+        {{- $social := dict "user" $user "website" $website | merge . -}}
+        {{- $socialArray = $socialArray | append $social -}}
+    {{- else -}}
+        {{- warnf "notrack: params.social.%s isn't a site in data/notrack/social.yaml, so it isn't shown" $website -}}
+    {{- end -}}
+{{- end -}}
+{{- range sort $socialArray "weight" -}}
+    {{- if .instance -}}
+    {{- /* The user is on a server of their choice, given as a handle
+           like @user@example.org, and instance is the path of the
+           profile on that server. */ -}}
+    {{- $handle := split (strings.TrimPrefix "@" .user) "@" -}}
+    {{- if not (and (eq (len $handle) 2) (index $handle 0) (index $handle 1)) -}}
+        {{- errorf "notrack: params.social.%s must be a full handle with the server, like \"@user@example.org\", not %q" .website .user -}}
+    {{- end -}}
+    {{- $href := printf "https://%s%s" (index $handle 1) (printf .instance (index $handle 0)) -}}
+    <li><a href="{{ $href }}" rel="me"><i class="{{- .icon.class -}}" aria-hidden="true"></i>{{ .title }}</a></li>
+    {{- else if .prefix -}}
+    <li><a href="{{- .prefix -}}{{ .user }}" rel="me"><i class="{{- .icon.class -}}" aria-hidden="true"></i>{{ .title }}</a></li>
+    {{- else if .template -}}
+    {{- /* safeURL keeps schemes like xmpp: that Go's templates would
+           otherwise replace with #ZgotmplZ. */ -}}
+    <li><a href="{{- printf .template .user | safeURL -}}" rel="me"><i class="{{- .icon.class -}}" aria-hidden="true"></i>{{ .title }}</a></li>
+    {{- else if .rss -}}
+    <li><a href="{{- partial "rss-url.html" . -}}"><i class="{{- .icon.class -}}" aria-hidden="true"></i>{{ .title }}</a></li>
+    {{- end -}}
+{{- end -}}

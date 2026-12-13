@@ -1,0 +1,10 @@
+{{- /* Renders a row of links to the sites in site.Params.social, or
+       nothing if there are none. */ -}}
+{{ with site.Params.social }}
+    <div class="social">
+        <ul>
+            {{ partial "social-links.html" . }}
+        </ul>
+    </div>
+    {{ printf "<!-- Icons are from Font Awesome Free, licensed under CC BY 4.0 (https://fontawesome.com/license/free) -->" | safeHTML }}
+{{ end }}

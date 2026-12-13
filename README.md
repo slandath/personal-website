@@ -1,8 +1,8 @@
 # Tom Slanda — Personal Website (Hugo)
 
 Resume and professional credentials site, built with [Hugo](https://gohugo.io/)
-(Go) using the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme
-via Hugo Modules. Deployed to Railway as a static website.
+(Go) using the [Notrack](https://github.com/gevhaz/hugo-theme-notrack) theme,
+vendored in `themes/notrack`. Deployed to Railway as a static website.
 
 The portfolio/projects site remains in
 [slandath/slandath.github.io](https://github.com/slandath/slandath.github.io)
