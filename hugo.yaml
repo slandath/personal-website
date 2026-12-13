@@ -1,0 +1,34 @@
+baseURL: https://www.tomslanda.com/
+locale: en-us
+title: Tom Slanda
+
+module:
+  imports:
+    - path: github.com/adityatelange/hugo-PaperMod
+
+disableKinds:
+  - taxonomy
+  - term
+
+menu:
+  main:
+    - name: Resume
+      url: /
+      weight: 1
+    - name: Resume PDF
+      url: /Resume.pdf
+      weight: 2
+
+params:
+  author: Tom Slanda
+  description: >-
+    I am an experienced Project Manager and Web Developer.
+  socialIcons:
+    - name: github
+      url: https://github.com/slandath
+    - name: linkedin
+      url: https://www.linkedin.com/in/tomslanda
+    - name: bluesky
+      url: https://bsky.app/profile/tomslanda.com
+    - name: email
+      url: mailto:tom.slanda@gmail.com
