@@ -1,9 +1,8 @@
 {{ define "main" }}
 <article class="post-single">
   <div class="post-content md-content">
-    <p><img src="{{ "/images/headshot.jpeg" | relURL }}" alt="Tom Slanda" width="160"></p>
+    {{ partial "index_profile.html" . }}
     {{ .Content }}
-    {{ partial "social_icons.html" (dict) }}
     <h2 id="resume-sections">Resume Sections</h2>
     <ul>
       {{ range slice "certifications" "work-experience" "education" "skills" }}
@@ -12,7 +11,6 @@
       {{ end }}
       {{ end }}
     </ul>
-    <p><a href="{{ "/Resume.pdf" | relURL }}">Download PDF</a></p>
   </div>
 </article>
 {{ end }}

@@ -14,6 +14,19 @@ menu:
       weight: 5
 
 params:
+  profileMode:
+    enabled: true
+    title: Tom Slanda
+    subtitle: "Program Coordinator at The Linux Foundation — experienced project manager and web developer."
+    imageUrl: "/images/headshot.jpeg"
+    imageTitle: "Tom Slanda"
+    imageWidth: 150
+    imageHeight: 150
+    buttons:
+      - name: Download PDF
+        url: "/Resume.pdf"
+      - name: Work Experience
+        url: "/work-experience/"
   author: Tom Slanda
   description: >-
     I am an experienced Project Manager and Web Developer.
