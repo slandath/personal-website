@@ -97,7 +97,7 @@ button:focus-visible {
 .post-content .job-nav a,
 .profile .button,
 .section-cards a,
-.entry-card h2 a {
+.post-content .entry-card h2 a {
     text-decoration: none;
 }
 
@@ -311,6 +311,7 @@ button:focus-visible {
     background: var(--entry);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
+    border-bottom: 3px solid var(--accent);
     border-radius: var(--radius);
     padding: 1.4rem 1.5rem;
     margin: 1.3rem 0;
