@@ -1,0 +1,40 @@
+{{ define "main" }}
+<main>
+    <article>
+        <h1 class="page-title">{{ .Title }}</h1>
+        {{ range hugo.Data.jobs }}
+        <h2><a href="{{ .url }}">{{ .name }}</a> ({{ .dates }})</h2>
+        <h3>{{ .title }}</h3>
+        <ul>
+          {{ range .bullets }}
+          <li>{{ . | markdownify }}</li>
+          {{ end }}
+        </ul>
+        {{ with .current_projects }}
+        <h3>Current Projects</h3>
+        <ul>
+          {{ range . }}
+          <li><a href="{{ .url }}">{{ .name }}</a></li>
+          {{ end }}
+        </ul>
+        {{ end }}
+        {{ with .past_projects }}
+        <h3>Past Projects</h3>
+        <ul>
+          {{ range . }}
+          <li><a href="{{ .url }}">{{ .name }}</a></li>
+          {{ end }}
+        </ul>
+        {{ end }}
+        {{ with .projects }}
+        <h3>Projects</h3>
+        <ul>
+          {{ range . }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+        {{ end }}
+        {{ end }}
+    </article>
+</main>
+{{ end }}

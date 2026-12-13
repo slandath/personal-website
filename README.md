@@ -10,10 +10,13 @@ The portfolio/projects site remains in
 
 ## Content
 
-- Homepage (`/`) is the resume: certifications and work experience are rendered
-  from `data/certifications.yml` and `data/jobs.yml`; Education and Skills live
-  in `content/_index.md`.
-- `/Resume.pdf` is served from `static/Resume.pdf`.
+- The homepage (`/`) is a landing page linking to one page per resume
+  section: `/certifications/`, `/work-experience/`, `/education/`, and
+  `/skills/`. Certifications and work experience are rendered from
+  `data/certifications.yml` and `data/jobs.yml` by per-page layouts;
+  Education and Skills are prose in their content files.
+- `/Resume.pdf` is served from `static/Resume.pdf` (Hugo has no PDF
+  generation; the PDF is provided in the repo).
 
 ## Run locally
 

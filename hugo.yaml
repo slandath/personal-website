@@ -9,12 +9,9 @@ disableKinds:
 
 menu:
   main:
-    - name: Resume
-      url: /
-      weight: 1
     - name: Resume PDF
       url: /Resume.pdf
-      weight: 2
+      weight: 5
 
 params:
   logo: images/headshot.jpeg

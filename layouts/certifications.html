@@ -1,0 +1,12 @@
+{{ define "main" }}
+<main>
+    <article>
+        <h1 class="page-title">{{ .Title }}</h1>
+        <ul>
+          {{ range hugo.Data.certifications }}
+          <li><a href="{{ .url }}">{{ .name }}</a> — {{ .description | markdownify }}</li>
+          {{ end }}
+        </ul>
+    </article>
+</main>
+{{ end }}
