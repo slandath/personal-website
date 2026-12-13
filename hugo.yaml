@@ -1,7 +1,7 @@
 baseURL: https://www.tomslanda.com/
 locale: en-us
 title: Tom Slanda
-theme: notrack
+theme: hugo-PaperMod
 
 disableKinds:
   - taxonomy
@@ -14,15 +14,15 @@ menu:
       weight: 5
 
 params:
-  logo: images/headshot.jpeg
-  favicon: favicon.ico
-  showBlogLatest: false
-  footer: "© Tom Slanda"
-  author:
-    name: Tom Slanda
-    email: tom.slanda@gmail.com
-  social:
-    github: slandath
-    linkedin: tomslanda
-    bluesky: tomslanda.com
-    email: tom.slanda@gmail.com
+  author: Tom Slanda
+  description: >-
+    I am an experienced Project Manager and Web Developer.
+  socialIcons:
+    - name: github
+      url: https://github.com/slandath
+    - name: linkedin
+      url: https://www.linkedin.com/in/tomslanda
+    - name: bluesky
+      url: https://bsky.app/profile/tomslanda.com
+    - name: email
+      url: mailto:tom.slanda@gmail.com

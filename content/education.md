@@ -1,5 +1,6 @@
 ---
 title: "Education"
+hideMeta: true
 menu:
   main:
     name: "Education"

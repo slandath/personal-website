@@ -1,5 +1,6 @@
 ---
 title: "Skills"
+hideMeta: true
 menu:
   main:
     name: "Skills"
