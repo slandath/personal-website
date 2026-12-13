@@ -95,8 +95,9 @@ button:focus-visible {
 /* Pills, buttons, and heading/card links are never underlined */
 .post-content .chip-list a,
 .post-content .job-nav a,
-.profile .button,
-.section-cards a,
+.post-content .profile .button,
+.post-content .buttons .button,
+.post-content.md-content .section-cards a,
 .post-content .entry-card h2 a {
     text-decoration: none;
 }
@@ -108,7 +109,8 @@ button:focus-visible {
 /* Education/Skills use entry cards like the other sections (see below). */
 
 /* Profile landing panel */
-.profile {
+.main .profile {
+    min-height: 0;
     background: linear-gradient(135deg, var(--entry) 55%, var(--accent-soft));
     border: 1px solid var(--border);
     border-radius: calc(var(--radius) * 1.6);
