@@ -4,7 +4,7 @@
     {{ partial "index_profile.html" . }}
     {{ .Content }}
     <h2 id="resume-sections">Resume Sections</h2>
-    <ul>
+    <ul class="section-cards">
       {{ range slice "certifications" "work-experience" "education" "skills" }}
       {{ with site.GetPage . }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>

@@ -18,7 +18,7 @@ params:
     enabled: true
     title: Tom Slanda
     subtitle: "Program Coordinator at The Linux Foundation — experienced project manager and web developer."
-    imageUrl: "/images/headshot.jpeg"
+    imageUrl: "images/headshot.jpeg"
     imageTitle: "Tom Slanda"
     imageWidth: 150
     imageHeight: 150
@@ -30,6 +30,16 @@ params:
   author: Tom Slanda
   description: >-
     I am an experienced Project Manager and Web Developer.
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  label:
+    icon: "images/headshot.jpeg"
+    iconHeight: 35
+  assets:
+    favicon: "/favicon.ico"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
   socialIcons:
     - name: github
       url: https://github.com/slandath

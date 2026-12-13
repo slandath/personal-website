@@ -1,6 +1,7 @@
 ---
 title: "Education"
 hideMeta: true
+weight: 30
 menu:
   main:
     name: "Education"

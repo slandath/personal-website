@@ -1,6 +1,7 @@
 ---
 title: "Skills"
 hideMeta: true
+weight: 40
 menu:
   main:
     name: "Skills"

@@ -1,0 +1,23 @@
+{{/* Project override of PaperMod post_nav_links: explicit resume-section order with relative links (theme version uses mainSections pages + absolute Permalinks, which bounce on staging hosts). */}}
+{{- $order := slice "certifications" "work-experience" "education" "skills" -}}
+{{- $current := strings.Trim .RelPermalink "/" -}}
+{{- $pos := -1 -}}
+{{- range $i, $slug := $order }}{{- if eq $slug $current }}{{- $pos = $i -}}{{- end }}{{- end -}}
+{{- if gt $pos -1 -}}
+<nav class="paginav">
+  {{- if gt $pos 0 -}}
+  {{- $prev := site.GetPage (index $order (sub $pos 1)) -}}
+  <a class="prev" href="{{ $prev.RelPermalink }}">
+    <span class="title">« Previous Section</span>
+    <span>{{ $prev.Title }}</span>
+  </a>
+  {{- end -}}
+  {{- if lt (add $pos 1) (len $order) -}}
+  {{- $next := site.GetPage (index $order (add $pos 1)) -}}
+  <a class="next" href="{{ $next.RelPermalink }}">
+    <span class="title">Next Section »</span>
+    <span>{{ $next.Title }}</span>
+  </a>
+  {{- end -}}
+</nav>
+{{- end -}}
