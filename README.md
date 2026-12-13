@@ -37,5 +37,6 @@ Output goes to `public/`.
 railway up --website
 ```
 
-Railpack detects Hugo, builds to `public/`, and serves the release from
-Railway's edge CDN.
+The `Dockerfile` pins Hugo extended 0.172.2, builds the site to `public/`,
+and Railway serves that output directory as a static Website release from
+its edge CDN (Railpack has no Hugo provider, so the build is containerized).
