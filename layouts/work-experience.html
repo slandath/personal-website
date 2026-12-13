@@ -13,7 +13,7 @@
       </ul>
     </nav>
     {{ range hugo.Data.jobs }}
-    <section class="job-card" id="{{ .name | urlize }}">
+    <section class="entry-card" id="{{ .name | urlize }}">
       <h2><a href="{{ .url }}">{{ .name }}</a></h2>
       <p class="job-dates">{{ .dates }}</p>
       <h3>{{ .title }}</h3>

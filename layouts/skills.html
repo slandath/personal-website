@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+  </header>
+  <div class="post-content md-content">
+    {{ range hugo.Data.skills }}
+    <section class="entry-card">
+      <h2>{{ .name }}</h2>
+      <p>{{ .description | markdownify }}</p>
+    </section>
+    {{ end }}
+  </div>
+  <footer class="post-footer">
+    {{ partial "post_nav_links.html" . }}
+  </footer>
+</article>
+{{ end }}

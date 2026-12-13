@@ -6,7 +6,7 @@
   </header>
   <div class="post-content md-content">
     {{ range hugo.Data.certifications }}
-    <section class="cert-entry">
+    <section class="entry-card">
       <h2><a href="{{ .url }}">{{ .name }}</a></h2>
       <p>{{ .description | markdownify }}</p>
     </section>

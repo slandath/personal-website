@@ -92,20 +92,20 @@ button:focus-visible {
     color: var(--accent);
 }
 
+/* Pills, buttons, and heading/card links are never underlined */
+.post-content .chip-list a,
+.post-content .job-nav a,
+.profile .button,
+.section-cards a,
+.entry-card h2 a {
+    text-decoration: none;
+}
+
 .post-content ul li::marker {
     color: var(--accent);
 }
 
-/* Prose section labels (Skills/Education pages) */
-.post-single .post-content > h3 {
-    font-size: 1rem;
-    text-transform: uppercase;
-    letter-spacing: 0.09em;
-    color: var(--secondary);
-    border-top: 1px solid var(--border);
-    padding-top: 1.1rem;
-    margin-top: 1.8rem;
-}
+/* Education/Skills use entry cards like the other sections (see below). */
 
 /* Profile landing panel */
 .profile {
@@ -252,25 +252,7 @@ button:focus-visible {
     transform: translateY(-1px);
 }
 
-.job-card {
-    scroll-margin-top: 96px;
-    background: var(--entry);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--accent);
-    border-radius: var(--radius);
-    padding: 1.5rem 1.6rem;
-    margin: 1.5rem 0;
-    box-shadow: 0 8px 22px rgb(20 23 29 / 0.06);
-}
-
-.job-card h2 {
-    margin: 0 0 0.2rem;
-    font-size: 1.5rem;
-}
-
-.job-card h2 a {
-    text-decoration: none;
-}
+/* Job entries share the unified .entry-card component below. */
 
 .job-dates {
     display: inline-block;
@@ -284,7 +266,7 @@ button:focus-visible {
     margin: 0 0 0.9rem;
 }
 
-.job-card h3 {
+.entry-card h3 {
     font-size: 0.92rem;
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -323,32 +305,33 @@ button:focus-visible {
     color: var(--theme);
 }
 
-/* Certifications entries: heading + description text */
-.cert-entry {
+/* Entry cards: shared component for all four resume sections */
+.entry-card {
+    scroll-margin-top: 96px;
     background: var(--entry);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
     border-radius: var(--radius);
-    padding: 1.15rem 1.4rem;
-    margin: 1.1rem 0;
-    box-shadow: 0 4px 14px rgb(20 23 29 / 0.05);
+    padding: 1.4rem 1.5rem;
+    margin: 1.3rem 0;
+    box-shadow: 0 8px 22px rgb(20 23 29 / 0.06);
     transition: transform 0.18s ease;
 }
 
-.cert-entry:hover {
+.entry-card:hover {
     transform: translateX(3px);
 }
 
-.cert-entry h2 {
+.entry-card h2 {
     margin: 0 0 0.3rem;
-    font-size: 1.25rem;
+    font-size: 1.35rem;
 }
 
-.cert-entry h2 a {
+.entry-card h2 a {
     text-decoration: none;
 }
 
-.cert-entry p {
+.entry-card p {
     margin: 0.2rem 0 0.3rem;
 }
 
@@ -387,7 +370,7 @@ button:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
     .section-cards li,
-    .cert-entry li,
+    .entry-card,
     .profile .button,
     .job-nav a,
     .social-icons a {
@@ -395,7 +378,7 @@ button:focus-visible {
     }
 
     .section-cards li:hover,
-    .cert-entry li:hover,
+    .entry-card:hover,
     .profile .button:hover,
     .job-nav a:hover,
     .social-icons a:hover {
@@ -419,8 +402,7 @@ button:focus-visible {
         background: #fff !important;
     }
 
-    .job-card,
-    .cert-entry li {
+    .entry-card {
         box-shadow: none;
         break-inside: avoid;
     }
