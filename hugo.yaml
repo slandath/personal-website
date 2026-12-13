@@ -2,9 +2,7 @@ baseURL: https://www.tomslanda.com/
 locale: en-us
 title: Tom Slanda
 
-module:
-  imports:
-    - path: github.com/adityatelange/hugo-PaperMod
+theme: hugo-PaperMod
 
 disableKinds:
   - taxonomy
