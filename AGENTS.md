@@ -1,3 +1,5 @@
+> House rules, file template, and project layout contract: [ORGANIZATION.md](/Users/tomslanda/Projects/ORGANIZATION.md)
+
 # personal-website — Hugo resume site (PaperMod), Railway static hosting
 
 Resume and credentials site. Hugo 0.172.2 extended (pinned in `Dockerfile`),
